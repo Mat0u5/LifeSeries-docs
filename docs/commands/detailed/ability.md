@@ -83,6 +83,76 @@ Shows current abilities.
 
 </div>
 
+## Summon Ability
+
+The summon ability is special in that it cannot be found in the in-between, unless you set up a player which is waiting to be summoned and is online.
+
+These players waiting to be summoned are not visible in the tab list, and are in spectator.
+
+You can add, remove or view these players with the `/ability options summon` command:
+
+<div class="command-block">
+
+### `/ability options summon add`
+
+Adds a player to the summon waiting list.
+
+```
+/ability options summon add <player>
+```
+
+**Arguments:**
+- `<player>` - Target player, does not need to be online.
+
+**Permissions:** Operator
+
+</div>
+
+<div class="command-block">
+
+### `/ability options summon remove`
+
+Removes a player from the summon waiting list.
+
+```
+/ability options summon remove <player>
+```
+
+**Arguments:**
+- `<player>` - Target player, does not need to be online.
+
+**Permissions:** Operator
+
+</div>
+
+<div class="command-block">
+
+### `/ability options list`
+
+Shows all currently waiting players in the summon list.
+
+```
+/ability options list
+```
+
+**Permissions:** Operator
+
+</div>
+
+<div class="command-block">
+
+### `/ability options clear`
+
+Clears all currently waiting players in the summon list.
+
+```
+/ability options clear
+```
+
+**Permissions:** Operator
+
+</div>
+
 
 
 ---
@@ -96,12 +166,13 @@ Shows current abilities.
 
 ::: details Command Permissions Summary
 
-| Command           | Permission Required |
-|-------------------|---------------------|
-| `/ability add`    | Operator            |
-| `/ability remove` | Operator            |
-| `/ability clear`  | Operator            |
-| `/ability get`    | Operator            |
+| Command            | Permission Required |
+|--------------------|---------------------|
+| `/ability add`     | Operator            |
+| `/ability remove`  | Operator            |
+| `/ability clear`   | Operator            |
+| `/ability get`     | Operator            |
+| `/ability options` | Operator            |
 :::
 
 <style scoped>
