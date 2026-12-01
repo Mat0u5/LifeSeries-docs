@@ -9,7 +9,7 @@ This command is only available in **Final Life**.
 ---
 
 ::: info List of Abilities (values for `<ability>`)
-`air_jump`, `blast_resistance`, `dash`, `extra_reach`, `feather_falling`, `fire_resistance`, `haste`, `health_vision`, `knockback_resistance`, `more_drops`, `projectile_protection`, `resistance`, `saturation`, `second_wind`, `shield_bash`, `smaller`, `speed`
+`air_jump`, `blast_resistance`, `dash`, `extra_reach`, `feather_falling`, `fire_resistance`, `haste`, `health_vision`, `knockback_resistance`, `more_drops`, `projectile_protection`, `resistance`, `saturation`, `second_wind`, `shield_bash`, `smaller`, `snail_protect`, `speed`, `summon`, `throw_swords`
 :::
 
 ## Commands
