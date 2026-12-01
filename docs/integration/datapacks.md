@@ -263,6 +263,10 @@ So this makes it so that every time a boogeyman is cured, they are:
 *This is just a proof of concept of what can be done.*
 :::
 
+## Other
+
+You can give any player the `lifeseries_disable_teams` to remove only them from the teams system.
+
 ---
 
 ## Related Pages
