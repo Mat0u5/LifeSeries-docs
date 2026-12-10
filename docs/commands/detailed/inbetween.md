@@ -54,7 +54,8 @@ Controls the number of stored deaths for the In-Between.
 
 ```
 /inbetween deaths
-/inbetween deaths <player/s> set <amount>
+/inbetween deaths set <player/s> <amount>
+/inbetween deaths get <player/s>
 ```
 
 **Arguments:**
