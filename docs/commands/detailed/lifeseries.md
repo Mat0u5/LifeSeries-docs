@@ -145,12 +145,14 @@ Opens the mod's config GUI.
 /lifeseries config set <key> <value>
 /lifeseries config setEvent <key> <canceled> <value>
 /lifeseries config get <key>
+/lifeseries config reset <season>
 ```
 
 **Arguments:**
 - `set <key> <value>` - This modifies the config via commands, does not require the mod client side.
 - `setEvent <key> <canceled> <value>` - This modifies the config **events* via commands, does not require the mod client side.
 - `get <key>` - Shows you the value of a key. In case of an integer value, the command return value is set to match.
+- `reset <seaoson>` - Fully resets the config of a given season.
 
 **Requirements:** Life Series mod client-side
 
