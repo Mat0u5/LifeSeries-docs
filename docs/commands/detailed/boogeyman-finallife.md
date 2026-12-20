@@ -107,6 +107,20 @@ Clears all boogeymen.
 
 </div>
 
+<div class="command-block">
+
+### `/boogeyman heartbeat`
+
+Toggles the boogeyman heartbeat on/off.
+
+```
+/boogeyman heartbeat
+```
+
+**Permissions:** Can only be used by a boogeyman.
+
+</div>
+
 ---
 
 ## Related Pages

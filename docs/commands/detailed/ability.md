@@ -99,6 +99,7 @@ Adds a player to the summon waiting list.
 
 ```
 /ability options summon add <player>
+/ability options summon add <player> [<animation>] - selects a specific animation for the player spawn.
 ```
 
 **Arguments:**
