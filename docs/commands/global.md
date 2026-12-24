@@ -10,6 +10,7 @@ Commands that are available in all seasons.
 - [`/subin`](/commands/detailed/subin) - Handle player substitutions
 - [`/boogeyman`](/commands/detailed/boogeyman) - Boogeyman manager
 - [`/givelife`](/commands/detailed/givelife) - Give lives to others
+- [`/lifeskins`](/commands/detailed/lifeskins) - Life Skins manager
 
 ::: tip Tip
 Clicking on one of the commands above will bring you to a detailed page about that command.

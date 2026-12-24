@@ -22,7 +22,9 @@ If you prefer a normal text editor interface over the config GUI, trivia questio
 - `config/lifeseries/wildlife/red-trivia.json`
 
 :::info Answer Options
-You can add any amount of possible answer options to each trivia question, but only one of them can be marked as the correct answer.
+You can add any amount of possible answer options to each trivia question, and mark any number of them as correct (or none at all).
+
+In the JSON files, `correct_answer_index` can be a single number, or a list for multiple correct answers, for example `[0, 2]`. The first answer has index `0`.
 :::
 
 ---

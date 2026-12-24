@@ -19,6 +19,7 @@ These commands work regardless of which season is selected:
 - [`/boogeyman`](/commands/detailed/boogeyman) - Boogeyman manager
 - [`/givelife`](/commands/detailed/givelife) - Give lives to others
 - [`/society`](/commands/detailed/society) - Secret Society manager
+- [`/lifeskins`](/commands/detailed/lifeskins) - Life Skins manager
 
 ### Season-Specific
 These commands are only available in specific seasons:
@@ -43,10 +44,12 @@ These commands are only available in specific seasons:
 - [`/trivia`](/commands/detailed/trivia-nicelife)
 - [`/nicelist`](/commands/detailed/nicelist)
 - [`/naughtylist`](/commands/detailed/naughtylist)
-### Final Life:
+#### Final Life:
 - [`/inbetween`](/commands/detailed/inbetween)
 - [`/ability`](/commands/detailed/ability)
 - [`/boogeyman`](/commands/detailed/boogeyman-finallife)
+- [`/trivia`](/commands/detailed/trivia-finallife)
+- [`/snail`](/commands/detailed/snail) - Only names and textures
 
 ## Quick Reference
 

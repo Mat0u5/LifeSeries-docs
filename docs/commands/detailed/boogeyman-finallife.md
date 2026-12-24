@@ -17,6 +17,8 @@ This command is only available in **Final Life**.
 
 Adds a player as the boogeyman.
 
+They are put into spectator, and can spawn themselves in during the session via a keybind (see [Final Life Boogeyman](/seasons/final-life#final-life-boogeyman)).
+
 ```
 /boogeyman finalLife add <player>
 ```
@@ -49,7 +51,7 @@ Removes a player as the boogeyman.
 
 ### `/boogeyman finalLife spawn`
 
-Respawns a player as the boogeyman, if they died already for example.
+Spawns in a boogeyman at their current location, without waiting for the spawn time. This can also be used to respawn them after a death in the same session.
 
 ```
 /boogeyman finalLife spawn <player>
@@ -111,7 +113,7 @@ Clears all boogeymen.
 
 ### `/boogeyman heartbeat`
 
-Toggles the boogeyman heartbeat on/off.
+Toggles your boogeyman heartbeat on/off. While it is on, players near you can hear their heartbeat.
 
 ```
 /boogeyman heartbeat
@@ -132,9 +134,10 @@ Toggles the boogeyman heartbeat on/off.
 
 ::: details Command Permissions Summary
 
-| Command             | Permission Required |
-|---------------------|---------------------|
-| `/boogeyman finalLife`  | Operator            |
+| Command                | Permission Required |
+|------------------------|---------------------|
+| `/boogeyman finalLife` | Operator            |
+| `/boogeyman heartbeat` | Boogeyman only      |
 :::
 
 <style scoped>

@@ -3,7 +3,8 @@
 Manage snails in Wild Life.
 
 ::: info Availability
-This command is only available in **Wild Life** when the Snails wildcard is active.
+This command is only available in **Wild Life** when the Snails wildcard is active.<br>
+`/snail names` and `/snail textures` are also available in **Final Life**, for the Snail Protect ability.
 :::
 
 ---
@@ -225,7 +226,7 @@ Allows you to despawn snails for players even when the Snails wildcard is not ac
 **Permissions:** Operator
 
 :::danger Snails Wildcard
-When the snails wildcard is active, the snails will automatically respawn again. To stop this, you can simply use the next command, `/snail control prevent`
+When the snails wildcard is active, the snails will automatically respawn again. To stop this, you can simply use the next command, `/snail control toggle`
 :::
 
 </div>
@@ -267,6 +268,7 @@ Toggles snails spawning for specific players.
 | `/snail names set`     | Operator            |
 | `/snail names reset`   | Operator            |
 | `/snail textures *`    | Operator            |
+| `/snail control *`     | Operator            |
 :::
 
 <style scoped>

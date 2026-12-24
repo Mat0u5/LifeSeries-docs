@@ -9,7 +9,11 @@ This command is only available in **Final Life**.
 ---
 
 ::: info List of Abilities (values for `<ability>`)
-`air_jump`, `blast_resistance`, `dash`, `extra_reach`, `feather_falling`, `fire_resistance`, `haste`, `health_vision`, `knockback_resistance`, `more_drops`, `projectile_protection`, `resistance`, `saturation`, `second_wind`, `shield_bash`, `smaller`, `snail_protect`, `speed`, `summon`, `throw_swords`
+`air_jump`, `blast_resistance`, `dash`, `extra_reach`, `feather_falling`, `fire_resistance`, `grappling_crossbow`, `ground_pound`, `haste`, `health_vision`, `invisibility`, `knockback_resistance`, `more_drops`, `parry`, `projectile_protection`, `resistance`, `ride_ravager`, `saturation`, `second_wind`, `shield_bash`, `smaller`, `smoke_screen`, `snail_protect`, `speed`, `summon`, `summon_vexes`, `throw_axes`, `throw_end_crystals`, `throw_swords`, `trident`
+
+See what each one does in the [Ability List](/seasons/final-life#ability-list).
+
+`extra_reach` and `smaller` are only available in 1.20.5+.
 :::
 
 ## Commands
@@ -26,6 +30,7 @@ Adds an ability to targets.
 
 **Arguments:**
 - `<player/s>` - Target player or players
+- `<ability>` - The ability to add (see the list above)
 
 **Permissions:** Operator
 
@@ -43,6 +48,7 @@ Removes an ability from targets.
 
 **Arguments:**
 - `<player/s>` - Target player or players
+- `<ability>` - The ability to remove (see the list above)
 
 **Permissions:** Operator
 
@@ -104,6 +110,7 @@ Adds a player to the summon waiting list.
 
 **Arguments:**
 - `<player>` - Target player, does not need to be online.
+- `[<animation>]` - One of `warden`, `sun` or `cherry`. If not specified, the least used animation is picked.
 
 **Permissions:** Operator
 
@@ -128,12 +135,12 @@ Removes a player from the summon waiting list.
 
 <div class="command-block">
 
-### `/ability options list`
+### `/ability options summon list`
 
 Shows all currently waiting players in the summon list.
 
 ```
-/ability options list
+/ability options summon list
 ```
 
 **Permissions:** Operator
@@ -142,12 +149,12 @@ Shows all currently waiting players in the summon list.
 
 <div class="command-block">
 
-### `/ability options clear`
+### `/ability options summon clear`
 
 Clears all currently waiting players in the summon list.
 
 ```
-/ability options clear
+/ability options summon clear
 ```
 
 **Permissions:** Operator

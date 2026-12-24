@@ -14,7 +14,7 @@ The Life Series Mod includes complete recreations of all official seasons, each 
 | [Wild Life](/seasons/wild-life)       | Completed   | 8 different Wildcards                   |
 | [Past Life](/seasons/past-life)       | Completed   | Secret society                          |
 | [Nice Life](/seasons/nice-life)       | Completed   | Santa bot, Nice/Naughty list            |
-| [Final Life](/seasons/final-life)     | In Progress | New Boogeyman, In-Between, Abilities    |
+| [Final Life](/seasons/final-life)     | Completed   | New Boogeyman, In-Between, Abilities    |
 |                                       |             |                                         |
 | [Real Life](/seasons/real-life)       | Completed   | April fools - Played in VR              |
 | [Simple Life](/seasons/simple-life)   | Completed   | April fools - Superflat world           | 
@@ -72,7 +72,6 @@ Once the clock strikes midnight, it stops moving. Everyone must sleep to pass th
 :::
 
 ::: details Final Life
-Final Life is still in progress. Things may change. (TODO remove after)<br> 
 Upon death, you are sent to the In-Between realm where you see into your past, and you make a choice to get a permanent ability.
 :::
 

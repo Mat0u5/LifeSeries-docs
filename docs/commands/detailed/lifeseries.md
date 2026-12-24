@@ -3,7 +3,8 @@
 The main command for managing the Life Series mod.
 
 ::: info Availability
-This command is **always available**, regardless of whether a series has been selected.
+This command is **always available**, regardless of whether a series has been selected.<br>
+You can also use the shorter `/ls` alias, for example `/ls config`.
 :::
 
 
@@ -131,6 +132,49 @@ Displays mod credits.
 
 </div>
 
+<div class="command-block">
+
+### `/lifeseries wiki`
+
+Gives you a link to this wiki.
+
+```
+/lifeseries wiki
+/lifeseries help
+```
+
+**Permissions:** None required
+
+</div>
+
+<div class="command-block">
+
+### `/lifeseries discord`
+
+Gives you a link to the mod Discord server.
+
+```
+/lifeseries discord
+```
+
+**Permissions:** None required
+
+</div>
+
+<div class="command-block">
+
+### `/lifeseries worlds`
+
+Gives you a link to download the pre-made worlds, which have the seeds of the original worlds.
+
+```
+/lifeseries worlds
+```
+
+**Permissions:** Operator
+
+</div>
+
 ---
 
 ## Config Commands
@@ -168,6 +212,34 @@ This command only works when you have the mod installed client-side.
 
 ::: tip Manual Editing Config
 You can also edit config files directly in `config/lifeseries/` in the running directory.
+:::
+
+</div>
+
+<div class="command-block">
+
+### `/lifeseries config reset`
+
+Resets the entire config of a given season.
+
+```
+/lifeseries config reset <series>
+/lifeseries config reset <series> confirm
+```
+
+**Arguments:**
+- `<series>` - The season to reset
+- `confirm` - Acknowledges the warning and proceeds.3
+
+**Permissions:** Operator
+
+::: info Using `confirm`
+The `confirm` flag is **required**.<br>
+This is done to prevent accidental deletions.
+:::
+
+::: tip Backups
+The old files are not lost, they get moved to `config/lifeseries/_deleted/<date>`.
 :::
 
 </div>
@@ -243,6 +315,9 @@ Re-enables the Life Series mod functionality if it was previously disabled with 
 | `/lifeseries getSeries`    | None                |
 | `/lifeseries version`      | None                |
 | `/lifeseries credits`      | None                |
+| `/lifeseries wiki`         | None                |
+| `/lifeseries discord`      | None                |
+| `/lifeseries worlds`       | Operator            |
 | `/lifeseries config`       | Variable            |
 | `/lifeseries reload`       | Operator            |
 | `/lifeseries disable`      | Operator            |

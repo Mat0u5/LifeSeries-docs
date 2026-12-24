@@ -1,10 +1,31 @@
 # In-Between Config
 
+## Config Options
+
+In the [Config](/config/overview), you can turn off the In-Between completely, or only its memory windows, isolated chat or change which deaths have trivia.
+
 ## Memories
 
 In `config/lifeseries/finallife/memories`, you will find an entry for each player that has logged in.
 
 Here, you can modify the image they will see in the windows on each death, as well as the sound that will play during that time.
+
+Each death has its own folder, with the images and deaths numbered inside by the windows index:
+```
+memories/
+  <player>/
+    death1/
+      1.jpg		- Image for the first window of the first death
+      1.ogg		- Sound for the first window of the first death
+      2.jpg		- Image for the second window of the first death
+      2.ogg		- Sound for the second window of the first death
+    death2/
+      ...
+```
+
+The sounds are optional. By default, there are memories for deaths 1, 2, 4 and 5 - as the third death has trivia.
+
+After changing the files, run `/lifeseries reload`.
 
 :::tip Files
 I recommend using a high quality image, preferably a 4K one, to prevent being able to see any blurriness in the windows.
@@ -15,7 +36,7 @@ You do not need to add the echo to the sounds, that will be added automatically 
 :::
 
 
-Supported image formats: PNG, JPG, JPEG
+Supported image formats: PNG, JPG, JPEG (up to 4096x4096 pixels)
 
 Supported sound formats: OGG
 

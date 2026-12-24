@@ -54,14 +54,21 @@ Controls the number of stored deaths for the In-Between.
 
 ```
 /inbetween deaths
-/inbetween deaths set <player/s> <amount>
-/inbetween deaths get <player/s>
+/inbetween deaths set <player> <amount>
+/inbetween deaths get <player>
 ```
 
 **Arguments:**
-- `<player/s>` - Target player or players
+- `<player>` - Target player
+- `<amount>` - Number of deaths to set
 
 **Permissions:** Operator
+
+::: warning Changing Lives
+The death count decides which abilities, memories and trivia show up in the In-Between, and it is separate from lives.
+
+If you change someone's lives with [`/lives`](/commands/detailed/lives), you might also need to change their death count.
+:::
 
 </div>
 

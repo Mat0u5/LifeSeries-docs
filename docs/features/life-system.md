@@ -20,6 +20,8 @@ Use the [`/lives`](/commands/detailed/lives) command to manage lives of any play
 - Gray = Dead
   :::
 
+Final Life uses [different colors](/seasons/final-life#lives), with a separate one for each of the 6 lives.
+
 ## Customizability
 
 Some aspects of the Life System can be customized in the [Config](/config/overview).

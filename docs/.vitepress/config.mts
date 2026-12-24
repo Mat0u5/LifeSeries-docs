@@ -128,6 +128,7 @@ export default defineConfig({
           { text: '/inbetween', link: '/commands/detailed/inbetween' },
           { text: '/ability', link: '/commands/detailed/ability' },
           { text: '/boogeyman (finallife)', link: '/commands/detailed/boogeyman-finallife' },
+          { text: '/trivia (finallife)', link: '/commands/detailed/trivia-finallife' },
 
           { text: 'Developer Commands', link: '/commands/detailed/dev_commands' }
         ]

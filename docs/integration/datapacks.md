@@ -30,6 +30,8 @@ By default, there are 6 teams:
 - `lives_3` - Green
 - `lives_4` - Dark Green
 
+Final Life has 2 additional teams `lives_5` to `lives_6`, and teams 1-6 have their different colors as in the original.
+
 #### Customizable Life Colors
 
 You can customize the color of teams just like any other team in Minecraft, using the `/team modify <team> color <color>` command.
@@ -161,6 +163,7 @@ The `Session` scoreboard has the following scores:
 | WILD_LIFE      | 6     |
 | PAST_LIFE      | 7     |
 | NICE_LIFE      | 8     |
+| FINAL_LIFE     | 9     |
 
 ### Limited Life Time Values
 
@@ -172,6 +175,12 @@ The `LimitedLife` scoreboard has the following scores (values correspond to time
 - TimeDeath: Time you lose for dying
 - TimeBoogeymanKill: Time you gain for killing someone as a boogeyman
 - TimeBoogeymanDeath: Time you lose for dying from the boogeyman
+
+### Final Life Deaths
+
+The `FinalLifeDeaths` scoreboard has the number of deaths of every player, which decides what shows up in the [In-Between](/seasons/final-life#in-between).
+
+The values in this scoreboard are actually the ones used by the mod, so changing them modifies behavior.
 
 ### Nice List
 
