@@ -68,10 +68,10 @@ You can add custom trivia questions, read more in [Nice Life Trivia](/config/nic
 
 ::: details Command Permissions Summary
 
-| Command              | Permission Required |
-|----------------------|---------------------|
-| `/trivia set`        | Operator            |
-| `/trivia resetUsed`  | Operator            |
+| Command             | Permission Required |
+|---------------------|---------------------|
+| `/trivia set`       | Operator            |
+| `/trivia resetUsed` | Operator            |
 :::
 
 <style scoped>
