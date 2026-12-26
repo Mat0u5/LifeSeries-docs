@@ -12,13 +12,13 @@ This command is only available in **Nice Life**.
 
 <div class="command-block">
 
-### `/trivia assign`
+### `/trivia set`
 
 This command allows you to pre-assign the trivia question for the following night.
 
 ```
-/trivia assign <question>
-/trivia assign reset
+/trivia set <question>
+/trivia set reset
 ```
 
 **Arguments:**
@@ -31,6 +31,20 @@ This command allows you to pre-assign the trivia question for the following nigh
 :::info
 You can only assign existing trivia (those in the files).
 :::
+
+</div>
+
+<div class="command-block">
+
+### `/trivia resetUsed`
+
+Resets which trivia questions have already been used, so they can all show up again.
+
+```
+/trivia resetUsed
+```
+
+**Permissions:** Operator
 
 </div>
 
@@ -54,9 +68,10 @@ You can add custom trivia questions, read more in [Nice Life Trivia](/config/nic
 
 ::: details Command Permissions Summary
 
-| Command              | Permission Required |
-|----------------------|---------------------|
-| `/trivia assign`     | Operator            |
+| Command             | Permission Required |
+|---------------------|---------------------|
+| `/trivia set`       | Operator            |
+| `/trivia resetUsed` | Operator            |
 :::
 
 <style scoped>

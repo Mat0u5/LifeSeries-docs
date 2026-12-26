@@ -39,11 +39,9 @@ Only available in Limited Life.
 
 ## Customizability
 
-For now, most custom recipes cannot be turned off, with the exception of the spawner recipe.
+Every custom recipe can be disabled or enabled in the [Config](/config/overview).
 
 The spawner recipe is only enabled by default in Secret Life and Wild Life.
-
-The spawner recipe can be disabled or enabled in the [Config](/config/overview).
 
 ---
 

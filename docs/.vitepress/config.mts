@@ -64,7 +64,9 @@ export default defineConfig({
           { text: 'Secret Life Tasks', link: '/config/secret-life-tasks' },
           { text: 'Wild Life Trivia', link: '/config/wild-life-trivia' },
           { text: 'Wild Life Snail Skins', link: '/config/wild-life-snails' },
-          { text: 'Nice Life Trivia', link: '/config/nice-life-trivia' }
+          { text: 'Nice Life Trivia', link: '/config/nice-life-trivia' },
+          { text: 'Final Life Trivia', link: '/config/final-life-trivia' },
+          { text: 'In-Between', link: '/config/inbetween' }
         ]
       },
       {
@@ -87,6 +89,7 @@ export default defineConfig({
           { text: 'Wild Life', link: '/seasons/wild-life' },
           { text: 'Past Life', link: '/seasons/past-life' },
           { text: 'Nice Life', link: '/seasons/nice-life' },
+          { text: 'Final Life', link: '/seasons/final-life' },
           { text: 'Real Life', link: '/seasons/real-life' },
           { text: 'Simple Life', link: '/seasons/simple-life' }
         ]
@@ -122,6 +125,10 @@ export default defineConfig({
           { text: '/vote', link: '/commands/detailed/vote' },
           { text: '/nicelist', link: '/commands/detailed/nicelist' },
           { text: '/naughtylist', link: '/commands/detailed/naughtylist' },
+          { text: '/inbetween', link: '/commands/detailed/inbetween' },
+          { text: '/ability', link: '/commands/detailed/ability' },
+          { text: '/boogeyman (finallife)', link: '/commands/detailed/boogeyman-finallife' },
+          { text: '/trivia (finallife)', link: '/commands/detailed/trivia-finallife' },
 
           { text: 'Developer Commands', link: '/commands/detailed/dev_commands' }
         ]

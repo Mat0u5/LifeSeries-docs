@@ -10,6 +10,10 @@ Only non-red players can become the Boogeyman, and they have to kill other non-r
 
 Boogeyman rolling is completely secret, so no one else knows who the Boogeyman is!
 
+:::info Final Life
+The Boogeyman works very differently in Final Life, see [Final Life Boogeyman](/seasons/final-life#final-life-boogeyman).
+:::
+
 If the boogeyman fails to kill another player before the end of the session, they will be dropped to their last life.
 
 :::tip

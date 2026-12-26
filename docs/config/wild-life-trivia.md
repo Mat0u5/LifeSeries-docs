@@ -11,6 +11,10 @@ In the [Config](/config/overview), you can find the `Trivia` category under `Sea
 
 ![img.png](/config_trivia.png)
 
+:::info Player-Specific trivia
+In the config menu, you can press the arrow on the right to bring down a menu where you can type a player's name. That player will then only be assigned those questions with their name bound to it.
+:::
+
 ### Config Files
 If you prefer a normal text editor interface over the config GUI, trivia questions can also be changed in the following files, but make sure you follow the JSON syntax:
 - `config/lifeseries/wildlife/easy-trivia.json`
@@ -18,7 +22,9 @@ If you prefer a normal text editor interface over the config GUI, trivia questio
 - `config/lifeseries/wildlife/red-trivia.json`
 
 :::info Answer Options
-You can add any amount of possible answer options to each trivia question, but only one of them can be marked as the correct answer.
+You can add any amount of possible answer options to each trivia question, and mark any number of them as correct (or none at all).
+
+In the JSON files, `correct_answer_index` can be a single number, or a list for multiple correct answers, for example `[0, 2]`. The first answer has index `0`.
 :::
 
 ---

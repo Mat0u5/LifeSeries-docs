@@ -85,11 +85,13 @@ Automatically pauses and unpauses the session timer at specific times.
 
 ```
 /session pause queue <time> <duration>
+/session pause queue reset
 ```
 
 **Arguments:**
 - `<time>` - When the session pauses in hours, minutes, and/or seconds format
 - `<duration>` - Duration (how long the session will remain paused) in hours, minutes, and/or seconds format
+- `reset` - Removes the queued pauses
 
 **Permissions:** Operator
 
@@ -110,7 +112,11 @@ Shows you the current queued session actions and allows you to remove them.
 
 ```
 /session actions
+/session actions remove <id>
 ```
+
+**Arguments:**
+- `<id>` - ID of the session action to remove
 
 **Permissions:** Operator
 

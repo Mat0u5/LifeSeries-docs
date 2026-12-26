@@ -135,20 +135,9 @@ This command only works when you have the mod installed client-side.
 
 </div>
 
-<div class="command-block">
-
-### `/wildcard finale`
-
-Makes the wildcards act like they do in the finale (or during Callback). This resets once the session ends.
-
-```
-/wildcard finale
-
-```
-
-**Permissions:** Operator
-
-</div>
+::: tip Finale
+To make the wildcards act like they do in the finale, start the session with [`/session start finale`](/commands/detailed/session).
+:::
 
 
 ## Related Pages
@@ -173,7 +162,6 @@ Makes the wildcards act like they do in the finale (or during Callback). This re
 | `/wildcard deactivate` | Operator            |
 | `/wildcard choose`     | Operator            |
 | `/wildcard effect`     | Operator            |
-| `/wildcard finale`     | Operator            |
 :::
 
 <style scoped>

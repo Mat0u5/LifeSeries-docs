@@ -12,6 +12,8 @@ Blacklists are useful to restrict overpowered items or items that don't fit the 
 
 By default, all helmets are blacklisted, along with some overpowered items, like the mace and end crystals.
 
+In Final Life, helmets are allowed, but they are invisible. This is controlled by the `Disable Helmet Rendering` option in the [Config](/config/overview).
+
 ## Customizability
 
 Blacklists can be customized in the [Config](/config/overview).

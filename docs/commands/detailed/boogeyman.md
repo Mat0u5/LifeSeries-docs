@@ -4,7 +4,8 @@ Manage the Boogeyman curse system.
 
 ::: info Availability
 This command is only available when the **Boogeyman has been enabled** in the [config](/config/overview).<br>
-Enabled by default in Last Life, Limited Life and Past Life.
+Enabled by default in Last Life, Limited Life and Past Life.<br>
+Final Life has its own Boogeyman, see [`/boogeyman finalLife`](/commands/detailed/boogeyman-finallife).
 :::
 
 ::: tip What is the Boogeyman?
@@ -15,6 +16,20 @@ For more information, see the [Boogeyman Overview](/features/boogeyman).
 ---
 
 ## Information Commands
+
+<div class="command-block">
+
+### `/boogeyman`
+
+Shows you your own Boogeyman status, if you are a Boogeyman.
+
+```
+/boogeyman
+```
+
+**Permissions:** None required
+
+</div>
 
 <div class="command-block">
 
@@ -242,17 +257,18 @@ Check the config files for details.
 
 ::: details Command Permissions Summary
 
-| Command                   | Permission Required |
-|---------------------------|---------------------|
-| `/boogeyman list`         | Operator            |
-| `/boogeyman count`        | Operator            |
-| `/boogeyman randomize` | Operator            |
-| `/boogeyman add`          | Operator            |
-| `/boogeyman remove`       | Operator            |
-| `/boogeyman clear`        | Operator            |
-| `/boogeyman cure`         | Operator            |
-| `/boogeyman fail`         | Operator            |
-| `/boogeyman selfFail`     | None                |
+| Command                 | Permission Required |
+|-------------------------|---------------------|
+| `/boogeyman`            | None                |
+| `/boogeyman list`       | Operator            |
+| `/boogeyman count`      | Operator            |
+| `/boogeyman randomize`  | Operator            |
+| `/boogeyman add`        | Operator            |
+| `/boogeyman remove`     | Operator            |
+| `/boogeyman clear`      | Operator            |
+| `/boogeyman cure`       | Operator            |
+| `/boogeyman fail`       | Operator            |
+| `/boogeyman selfFail`   | None                |
 :::
 
 <style scoped>
